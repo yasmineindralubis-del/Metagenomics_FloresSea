@@ -1,0 +1,6 @@
+BioProject: PRJNA1218935
+Run: SRR31911206
+Sample: Sea Water Metagenome 2
+Format: SRA
+Size: 991 MB
+Source: NCBI SRA
